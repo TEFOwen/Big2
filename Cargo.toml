@@ -1,0 +1,19 @@
+[package]
+name = "big2"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "big2"
+crate-type = ["cdylib"]
+
+[dependencies]
+once_cell = "1.21.4"
+rand = "0.10.3"
+rand_distr = "0.6.0"
+rustc-hash = "2.1.3"
+thiserror = "2.0.21"
+pyo3 = "0.30.1"
+
+# [profile.release]
+# debug = true
